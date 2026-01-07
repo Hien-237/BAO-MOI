@@ -1,0 +1,51 @@
+  /* Giữ nguyên phần CSS cũ của bạn ở đây */
+        body, html {
+             margin: 0;
+             padding: 0; 
+             height: 100%; 
+             font-family: 'Roboto',sans-serif;
+             }
+        .login-container { 
+            background-color: #5850ec;
+            height: 100vh;
+            display: flex;
+            justify-content: center; 
+            align-items: center; 
+        }
+        .login-card {
+             background: #ffffff;
+             padding: 40px; 
+             border-radius: 20px;
+             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); 
+             width: 100%; max-width: 400px;
+             text-align: center;
+             }
+        .login-card h2 {
+             color: #2563eb; 
+             margin-bottom: 30px; 
+             font-size: 32px; }
+        .input-group { 
+            position: relative; 
+            margin-bottom: 20px; 
+        }
+        .input-group i { 
+            position: absolute; 
+            left: 15px; 
+            top: 50%; 
+            transform: translateY(-50%); 
+            color: #6b7280;
+         }
+        .input-group input { 
+            width: 90%; 
+            padding: 12px 15px 12px 40px; 
+            border: 1px solid #d1d5db; 
+            border-radius: 30px; 
+            outline: none; }
+        .btn-login { 
+            background-color: #f97316; 
+            color: white; 
+            border: none; 
+            padding: 10px 40px; 
+            border-radius: 30px; 
+            font-weight: bold; 
+            cursor: pointer; }

@@ -1,0 +1,84 @@
+
+.container { display: flex; min-height: 100vh; }
+
+/* MAIN CONTENT SETTINGS */
+.main-content { flex: 1; padding: 50px 70px; }
+.header-title h2 { font-size: 26px; font-weight: bold; margin-bottom: 5px; }
+.header-title p { font-size: 12px; color: #888; margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+
+/* KHUNG TRẮNG FORM (Shadow dày) */
+.settings-container {
+    background: white;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 20px 20px 60px rgba(0, 0, 0, 0.1); /* Đổ bóng lan rộng */
+}
+
+.form-section-title {
+    color: #3b44ff; /* Màu xanh nổi bật */
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Chia 2 cột giống ảnh */
+    gap: 30px 50px;
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    color: #3b3939;
+    margin-bottom: 10px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none;
+}
+
+/* LOGO UPLOAD SECTION */
+.logo-upload { margin-top: 20px; }
+.logo-preview {
+    width: 150px;
+    height: 80px;
+    background-color: #e0e0e0;
+    margin-bottom: 15px;
+}
+
+.custom-file-upload {
+    display: inline-block;
+    padding: 4px 12px;
+    background: #1c26db;
+    color: rgb(255, 255, 255);
+    font-size: 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    width: 100px;
+}
+
+input[type="file"] { display: none; }
+
+/* NÚT THAO TÁC (Góc dưới phải) */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.btn-cancel, .btn-save {
+    padding: 10px 40px;
+    border-radius: 12px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-cancel { background-color: #d9d9d9; color: white; }
+.btn-save { background-color: #1a00ff; color: white; }

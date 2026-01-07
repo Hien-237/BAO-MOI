@@ -1,0 +1,874 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f5f5;
+    min-height: 100vh;
+}
+
+
+/* ===== TOP LOGO ===== */
+.top-logo {
+    background: white;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 36px;
+    font-weight: 700;
+    display: inline-block;
+    letter-spacing: -1px;
+}
+
+.logo-text {
+    color: #e63946;
+}
+
+.logo-dot {
+    color: #999;
+}
+
+/* ===== CYAN HEADER ===== */
+.header {
+    background: #1fd4d4;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(31, 212, 212, 0.2);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    gap: 20px;
+}
+/* Container bao quanh */
+.search-box {
+    flex: 1;
+    max-width: 450px; /* Giới hạn độ rộng */
+    margin: 0 20px;
+}
+
+.search-form {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #f1f3f4; /* Màu nền xám nhạt hiện đại */
+    border-radius: 50px; /* Bo tròn hoàn toàn */
+    padding: 5px 15px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+/* Icon kính lúp */
+.search-icon {
+    color: #5f6368;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+/* Ô nhập liệu */
+.search-input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    padding: 8px 0;
+    font-size: 15px;
+    color: #3c4043;
+}
+
+/* Nút tìm kiếm bên trong */
+.search-btn {
+    background: #1FD4D4; /* Màu xanh thương hiệu của bạn */
+    color: white;
+    border: none;
+    padding: 6px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.3s;
+    margin-left: 10px;
+    opacity: 0; /* Ẩn nút đi, chỉ hiện khi focus */
+    transform: translateX(10px);
+}
+
+/* HIỆU ỨNG KHI CLICK VÀO (FOCUS) */
+.search-form:focus-within {
+    background: #fff;
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    border-color: #1FD4D4;
+}
+
+.search-form:focus-within .search-btn {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.search-input::placeholder {
+    color: #80868b;
+    font-style: italic;
+}
+
+  /* Tắt gạch chân và đổi màu mặc định của tất cả các liên kết */
+a {
+    text-decoration: none; /* Bỏ gạch chân */
+    color: #333;           /* Đổi màu chữ thành màu đen xám (thay vì xanh) */
+    transition: 0.3s;      /* Hiệu ứng mượt khi đổi màu */
+}
+
+/* Khi di chuột vào link */
+a:hover {
+    color: #007bff;       /* Màu xanh sẽ chỉ hiện lên khi di chuột vào (tùy chọn) */
+    text-decoration: none; /* Đảm bảo không hiện gạch chân khi di chuột */
+}
+
+/* Riêng cho các tiêu đề bài viết để màu đậm hơn */
+.post-title a, 
+.grid-post-title a, 
+.related-post-content h4 a {
+    color: #000;           /* Màu đen hoàn toàn cho tiêu đề */
+    font-weight: bold;
+}
+/* ===== DATE/WEATHER SECTION ===== */
+.date-weather {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.icon-placeholder {
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.icon-placeholder:hover {
+    transform: scale(1.05);
+}
+
+/* ===== SEARCH BOX ===== */
+.search-box {
+    flex: 1;
+    max-width: 400px;
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 25px;
+    padding: 10px 20px;
+    gap: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.search-box:focus-within {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.search-icon {
+    font-size: 18px;
+    color: #666;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+/* ===== LOGIN BUTTON ===== */
+.login-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.login-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-1px);
+}
+
+.user-icon {
+    font-size: 18px;
+}
+
+/* ===== NAVIGATION BAR ===== */
+.navbar {
+    background: white;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 20px;
+}
+
+.nav-item {
+    padding: 15px 18px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 15px;
+    white-space: nowrap;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border-bottom: 3px solid transparent;
+}
+
+.nav-item:hover {
+    color: #1fd4d4;
+    border-bottom-color: #1fd4d4;
+    background: rgba(31, 212, 212, 0.05);
+}
+
+.nav-item.active {
+    color: #1fd4d4;
+    border-bottom-color: #1fd4d4;
+}
+
+.nav-item.home-icon {
+    font-size: 20px;
+}
+
+/* ===== MAIN CONTAINER (Grid Layout) ===== */
+.main-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 30px;
+    align-items: start;
+}
+
+/* ===== CONTENT AREA ===== */
+.content-area {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* ===== FEATURED POST (Large) ===== */
+.featured-post.large {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.featured-post.large:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transform: translateY(-3px);
+}
+
+.featured-post.large .post-image {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.featured-post.large .post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.featured-post.large:hover .post-image img {
+    transform: scale(1.05);
+}
+
+.featured-post.large .post-content {
+    padding: 25px;
+}
+
+.featured-post.large .post-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+}
+
+.featured-post.large:hover .post-title {
+    color: #1fd4d4;
+}
+
+.featured-post.large .post-desc {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.7;
+}
+
+/* ===== GRID POSTS (3 columns) ===== */
+.grid-posts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.grid-post-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.grid-post-card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+.grid-post-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #222;
+    padding: 15px 15px 10px;
+    line-height: 1.4;
+    transition: color 0.3s ease;
+}
+
+.grid-post-card:hover .grid-post-title {
+    color: #1fd4d4;
+}
+
+.grid-post-image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.grid-post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.grid-post-card:hover .grid-post-image img {
+    transform: scale(1.08);
+}
+
+.grid-post-desc {
+    padding: 10px 15px 15px;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    position: sticky;
+    top: 80px;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.sidebar-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #1fd4d4;
+}
+
+/* ===== RELATED POST CARDS ===== */
+.related-post-card {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    position: relative;
+}
+
+.related-post-card:hover {
+    background: #f8f9fa;
+    transform: translateX(3px);
+}
+
+.related-post-card:last-child {
+    margin-bottom: 0;
+}
+
+.related-post-image {
+    flex: 0 0 100px;
+    height: 70px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.related-post-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.related-post-card:hover .related-post-image img {
+    transform: scale(1.1);
+}
+
+.related-post-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.related-post-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+    line-height: 1.3;
+    transition: color 0.3s ease;
+}
+
+.related-post-card:hover .related-post-title {
+    color: #1fd4d4;
+}
+
+.related-post-desc {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.discord-icon {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    font-size: 20px;
+    color: #5865F2;
+    transition: transform 0.2s ease;
+}
+
+.related-post-card:hover .discord-icon {
+    transform: scale(1.2);
+}
+
+/* ===== ARTICLE PAGE ===== */
+.article-content {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    position: relative;
+}
+
+.article-discord-icon {
+    position: absolute;
+    top: 40px;
+    left: -30px;
+    font-size: 32px;
+    color: #5865F2;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.article-discord-icon:hover {
+    transform: scale(1.2);
+}
+
+.article-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #222;
+    line-height: 1.3;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.article-body {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.article-image {
+    width: 100%;
+    margin: 0;
+}
+
+.article-image img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.article-text {
+    font-size: 17px;
+    color: #444;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .main-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .grid-posts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-wrap: wrap;
+    }
+
+    .date-weather {
+        order: 1;
+        flex: 1;
+        font-size: 14px;
+    }
+
+    .icon-placeholder {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+
+    .login-btn {
+        order: 2;
+        font-size: 14px;
+    }
+
+    .search-box {
+        order: 3;
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+
+    .navbar {
+        position: static;
+    }
+
+    .navbar-container {
+        overflow-x: auto;
+        gap: 2px;
+        padding: 0 10px;
+    }
+
+    .navbar-container::-webkit-scrollbar {
+        height: 3px;
+    }
+
+    .navbar-container::-webkit-scrollbar-thumb {
+        background: #1fd4d4;
+        border-radius: 10px;
+    }
+
+    .nav-item {
+        padding: 12px 16px;
+        font-size: 14px;
+        min-width: 44px;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .featured-post.large .post-image {
+        height: 250px;
+    }
+
+    .grid-posts {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== SMOOTH SCROLLING ===== */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== SELECTION STYLING ===== */
+::selection {
+    background: #1fd4d4;
+    color: white;
+}
+
+::-moz-selection {
+    background: #1fd4d4;
+    color: white;
+}
+/* Đảm bảo ảnh trong bài viết không bao giờ to quá khung chứa */
+.article-image img, 
+.detail-thumbnail,
+.post-item img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+
+.post-item {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+    align-items: flex-start;
+}
+
+.article-image {
+    flex: 0 0 250px; 
+}
+
+.article-image img {
+    width: 100%;
+    height: 160px; 
+    border-radius: 8px;
+}
+/* Thiết lập cơ bản cho Footer */
+.site-footer {
+    background-color: #f4f6f8; /* Màu xám rất nhạt, tách biệt nhẹ với nền trắng nội dung */
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-top: 40px; /* Cách phần nội dung bên trên */
+}
+
+/* Dải màu xanh ngọc ở mép trên footer (Match với Header của bạn) */
+.footer-top-bar {
+    height: 4px;
+    background-color: #00bfa5; /* Màu xanh ngọc giống header */
+    width: 100%;
+}
+
+.container {
+    max-width: 1140px; /* Độ rộng chuẩn giống container của Báo Mới */
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Layout chia cột */
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px 0;
+    justify-content: space-between;
+}
+
+.footer-col {
+    margin-bottom: 20px;
+}
+
+/* Cột 1: Brand lớn hơn chút */
+.brand-col {
+    flex: 2;
+    min-width: 300px;
+    padding-right: 20px;
+}
+
+/* Các cột còn lại */
+.links-col, .app-col {
+    flex: 1;
+    min-width: 180px;
+}
+
+/* Styling Logo Text giả lập hình ảnh */
+.footer-logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.logo-red { color: #d32f2f; } /* Màu đỏ chữ Báo */
+.logo-gray { color: #757575; } /* Màu xám chữ Mới */
+
+/* Typography */
+.license-text {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.address {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+/* Links */
+.site-footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.site-footer ul li {
+    margin-bottom: 10px;
+}
+
+.site-footer a {
+    color: #555;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.site-footer a:hover {
+    color: #00bfa5; /* Hover ra màu xanh ngọc */
+}
+
+/* Nút tải App giả lập */
+.app-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.btn-app {
+    display: inline-block;
+    background: #333;
+    color: #fff !important;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 13px;
+    width: fit-content;
+}
+
+/* Phần Copyright dưới cùng */
+.footer-bottom {
+    background-color: #e9ecef;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #ddd;
+}
+
+
+/* ===== TỐI ƯU RESPONSIVE MOBILE MENU ===== */
+@media (max-width: 768px) {
+    
+    .footer-content {
+        flex-direction: column;
+    }
+    .footer-col {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+   
+    .navbar-container {
+        display: flex !important;
+        flex-wrap: nowrap !important; 
+        overflow-x: auto !important;  
+        padding: 5px 10px !important;
+        gap: 5px !important;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .nav-item {
+        padding: 10px 15px !important;
+        white-space: nowrap !important; 
+        flex: 0 0 auto !important;     
+    }
+
+   
+    .navbar-container::-webkit-scrollbar {
+        display: none;
+    }
+
+   
+    .post-item {
+        flex-direction: column !important; 
+        gap: 15px !important;
+    }
+
+    .article-image {
+        flex: 0 0 auto !important; 
+        width: 100% !important;    
+    }
+
+    .article-image img {
+        width: 100% !important;
+        height: 200px !important;  
+        object-fit: cover;
+    }
+
+   
+    .post-item .post-content {
+        width: 100% !important;
+    }
+
+    .post-item h3 {
+        font-size: 18px !important;
+        margin-bottom: 8px;
+    }
+
+    
+}

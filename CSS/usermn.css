@@ -1,0 +1,61 @@
+
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    padding: 50px;
+}
+
+.main-content h2 {
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+/* KHUNG TRẮNG ĐỔ BÓNG (Quan trọng nhất) */
+.table-container {
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1); /* Hiệu ứng vệt mờ dưới bảng */
+    min-height: 400px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    color: #a1a1a1; /* Màu chữ nhạt cho tiêu đề bảng */
+    font-weight: normal;
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+td {
+    padding: 15px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+/* ICON THAO TÁC */
+.actions i {
+    font-size: 18px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.btn-edit {
+    color: #4d7cff;
+}
+
+.btn-delete {
+    color: #ff4d4d;
+}
+
