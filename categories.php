@@ -217,7 +217,7 @@ mysqli_data_seek($result, 0);
     </div>
 </footer>
 <style>
-    /* ===== TỐI ƯU RESPONSIVE MOBILE===== */
+    /*TỐI ƯU RESPONSIVE MOBILE*/
 @media (max-width: 768px) {
     
   
